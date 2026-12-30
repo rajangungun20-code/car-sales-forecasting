@@ -1,7 +1,7 @@
 streamlit
-numpy
 pandas
-matplotlib
-tensorflow
+numpy<2.0.0
 scikit-learn
-statsmodels
+tensorflow
+matplotlib
+
